@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 Gem::Specification.new do |spec|
-  spec.name = 'aurora-snow'
+  spec.name = 'aurora_snow'
   spec.version = '0.0.1'
   spec.authors = 'Stuart Farnaby, Big Bear Studios'
   spec.license = 'MIT'
